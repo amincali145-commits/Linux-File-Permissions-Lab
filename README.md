@@ -45,5 +45,16 @@ This lab helped me understand access control, user privileges and the principle 
 ## Conclusion
 I successfully completed the practical lab and improved my understanding of Linux file permissions.
 
-Completed: 13 December 2026
+
+## Practical Lab Screenshots
+
+### 1. User Identification
+Demonstrating whoami, id and groups commands.
+
+![User Identification](01-user-identification%2001%20.jpg)
+
+### 2. Linux File Permissions
+Demonstrating chmod 600, 640 and 644, permission verification and troubleshooting.
+
+![File Permissions](IMG_1639.jpeg)
 
